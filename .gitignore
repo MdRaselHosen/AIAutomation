@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.env.*
+.DS_Store
+# Ignore local editor files
+.vscode/
+.idea/
+aiautoenv/
+# Ignore service account JSON if you add your own locally
+*aiautomation-*.json
+aiautomation-500517-175f81b9e272.json
